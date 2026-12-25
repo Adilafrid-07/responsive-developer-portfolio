@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 500" width="520" height="500" role="img" aria-labelledby="heroArtTitle heroArtDesc">
+  <title id="heroArtTitle">Minimalist developer illustration for Muhammed Aadil Afrid</title>
+  <desc id="heroArtDesc">Abstract geometric portrait frame surrounded by subtle software engineering and AI node accents in white, slate, blue, and violet.</desc>
+  <defs>
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="softOrbBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="softOrbViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BFDBFE"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
+    </linearGradient>
+    <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="chipShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1E3A8A" flood-opacity="0.10"/>
+    </filter>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#CBD5E1" fill-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Soft outer canvas backdrop -->
+  <rect x="28" y="22" width="464" height="456" rx="40" fill="url(#bgGlow)" stroke="url(#cardStroke)" stroke-width="1.5"/>
+  <rect x="52" y="46" width="416" height="408" rx="28" fill="url(#dotGrid)" opacity="0.55"/>
+
+  <!-- Subtle atmospheric orbs -->
+  <circle cx="132" cy="118" r="92" fill="url(#softOrbBlue)"/>
+  <circle cx="390" cy="365" r="108" fill="url(#softOrbViolet)"/>
+
+  <!-- Decorative orbit rings -->
+  <circle cx="260" cy="242" r="148" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="5 7"/>
+  <circle cx="260" cy="242" r="184" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Orbit dots -->
+  <circle cx="144" cy="150" r="6" fill="#2563EB" fill-opacity="0.85"/>
+  <circle cx="404" cy="204" r="5" fill="#7C3AED" fill-opacity="0.8"/>
+  <circle cx="192" cy="374" r="4.5" fill="#6366F1" fill-opacity="0.7"/>
+  <circle cx="356" cy="118" r="4" fill="#93C5FD"/>
+
+  <!-- Main central profile card -->
+  <g filter="url(#softShadow)">
+    <rect x="118" y="92" width="284" height="316" rx="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <!-- Subtle top window bar -->
+    <circle cx="146" cy="118" r="4.5" fill="#DBEAFE"/>
+    <circle cx="162" cy="118" r="4.5" fill="#DDD6FE"/>
+    <circle cx="178" cy="118" r="4.5" fill="#E2E8F0"/>
+    <rect x="292" y="112" width="84" height="12" rx="6" fill="#F1F5F9"/>
+
+    <!-- Minimal geometric profile emblem -->
+    <circle cx="260" cy="214" r="66" fill="url(#avatarBg)"/>
+    <circle cx="260" cy="214" r="66" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.45"/>
+
+    <!-- Minimalist stylized bust silhouette inside circle -->
+    <clipPath id="portraitClip">
+      <circle cx="260" cy="214" r="64"/>
+    </clipPath>
+    <g clip-path="url(#portraitClip)">
+      <path d="M196 278C198 248 224 234 260 234C296 234 322 248 324 278V290H196V278Z" fill="url(#accentGrad)" opacity="0.92"/>
+      <!-- Neck -->
+      <rect x="249" y="218" width="22" height="22" rx="8" fill="#1E293B"/>
+      <!-- Clean minimal head shape -->
+      <circle cx="260" cy="194" r="28" fill="#0F172A"/>
+      <!-- Subtle accent hair silhouette highlight -->
+      <path d="M233 190C234 170 247 161 262 162C276 163 287 172 287 186C281 177 271 174 260 175C249 176 239 180 233 190Z" fill="#3B82F6" opacity="0.6"/>
+      <!-- Collar detail -->
+      <path d="M245 236L260 250L275 236" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    </g>
+
+    <!-- Monogram pill & identity lines inside card -->
+    <rect x="190" y="298" width="140" height="14" rx="7" fill="#0F172A"/>
+    <rect x="208" y="322" width="104" height="9" rx="4.5" fill="#94A3B8" opacity="0.65"/>
+
+    <!-- Minimal stack of pill tags -->
+    <rect x="150" y="352" width="66" height="26" rx="13" fill="#EFF6FF"/>
+    <rect x="166" y="362" width="34" height="6" rx="3" fill="#2563EB"/>
+
+    <rect x="226" y="352" width="76" height="26" rx="13" fill="#F5F3FF"/>
+    <rect x="242" y="362" width="44" height="6" rx="3" fill="#7C3AED"/>
+
+    <rect x="312" y="352" width="58" height="26" rx="13" fill="#F1F5F9"/>
+    <rect x="326" y="362" width="30" height="6" rx="3" fill="#475569"/>
+  </g>
+
+  <!-- Floating card: top-right code snippet motif -->
+  <g filter="url(#chipShadow)">
+    <rect x="336" y="66" width="146" height="84" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <rect x="354" y="84" width="36" height="8" rx="4" fill="#2563EB"/>
+    <rect x="396" y="84" width="58" height="8" rx="4" fill="#CBD5E1"/>
+    <rect x="366" y="102" width="78" height="8" rx="4" fill="#7C3AED" fill-opacity="0.75"/>
+    <rect x="366" y="120" width="52" height="8" rx="4" fill="#94A3B8" fill-opacity="0.55"/>
+    <rect x="424" y="120" width="28" height="8" rx="4" fill="#60A5FA"/>
+  </g>
+
+  <!-- Floating card: bottom-left AI node motif -->
+  <g filter="url(#chipShadow)">
+    <rect x="42" y="328" width="132" height="92" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <!-- Connected neural nodes -->
+    <line x1="74" y1="360" x2="108" y2="352" stroke="#93C5FD" stroke-width="2"/>
+    <line x1="74" y1="360" x2="108" y2="378" stroke="#C4B5FD" stroke-width="2"/>
+    <line x1="74" y1="388" x2="108" y2="378" stroke="#93C5FD" stroke-width="2"/>
+    <line x1="108" y1="352" x2="142" y2="365" stroke="#818CF8" stroke-width="2"/>
+    <line x1="108" y1="378" x2="142" y2="365" stroke="#A78BFA" stroke-width="2"/>
+
+    <circle cx="74" cy="360" r="6" fill="#2563EB"/>
+    <circle cx="74" cy="388" r="5" fill="#60A5FA"/>
+    <circle cx="108" cy="352" r="5.5" fill="#7C3AED"/>
+    <circle cx="108" cy="378" r="6" fill="#4F46E5"/>
+    <circle cx="142" cy="365" r="7" fill="url(#accentGrad)"/>
+
+    <rect x="64" y="400" width="88" height="6" rx="3" fill="#CBD5E1"/>
+  </g>
+
+  <!-- Floating subtle badge: top-left geometric spark -->
+  <g filter="url(#chipShadow)">
+    <rect x="62" y="138" width="54" height="54" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <path d="M89 150C89.8 158.2 95.8 164.2 104 165C95.8 165.8 89.8 171.8 89 180C88.2 171.8 82.2 165.8 74 165C82.2 164.2 88.2 158.2 89 150Z" fill="url(#accentGrad)"/>
+  </g>
+
+  <!-- Floating subtle badge: bottom-right build check mark -->
+  <g filter="url(#chipShadow)">
+    <rect x="394" y="346" width="60" height="60" rx="18" fill="url(#accentGrad)"/>
+    <path d="M412 376L421 385L437 368" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

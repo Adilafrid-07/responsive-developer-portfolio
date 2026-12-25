@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="nxTitle nxDesc">
+  <title id="nxTitle">Nexora illustration</title>
+  <desc id="nxDesc">Minimalist illustration depicting a smartphone wirelessly connected to a laptop computer for remote control.</desc>
+  <defs>
+    <linearGradient id="nxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="nxAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="nxShadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#nxBg)"/>
+  <circle cx="140" cy="76" r="105" fill="#2563EB" fill-opacity="0.06"/>
+  <circle cx="510" cy="332" r="108" fill="#7C3AED" fill-opacity="0.07"/>
+
+  <!-- Wireless connection arcs -->
+  <path d="M222 198C268 158 318 158 352 178" fill="none" stroke="url(#nxAccent)" stroke-width="2.6" stroke-dasharray="6 7" stroke-linecap="round"/>
+  <path d="M222 224C268 248 318 246 352 228" fill="none" stroke="#93C5FD" stroke-width="2" stroke-dasharray="5 7" stroke-linecap="round"/>
+  <!-- Signal badge center -->
+  <g filter="url(#nxShadow)">
+    <circle cx="282" cy="196" r="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M273 196A9 9 0 0 1 291 196" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M269 191A15 15 0 0 1 295 191" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="282" cy="200" r="3" fill="url(#nxAccent)"/>
+  </g>
+
+  <!-- Laptop device -->
+  <g filter="url(#nxShadow)">
+    <!-- Screen bezel -->
+    <rect x="330" y="96" width="246" height="172" rx="16" fill="#0F172A"/>
+    <rect x="342" y="108" width="222" height="148" rx="9" fill="#FFFFFF"/>
+    <!-- Screen UI -->
+    <rect x="342" y="108" width="222" height="26" rx="9" fill="#F8FAFC"/>
+    <rect x="342" y="122" width="222" height="12" fill="#F8FAFC"/>
+    <circle cx="358" cy="121" r="3.5" fill="#CBD5E1"/>
+    <circle cx="370" cy="121" r="3.5" fill="#CBD5E1"/>
+    <circle cx="382" cy="121" r="3.5" fill="#CBD5E1"/>
+
+    <!-- Minimalist desktop panels -->
+    <rect x="358" y="148" width="122" height="90" rx="10" fill="#F1F5F9"/>
+    <rect x="372" y="164" width="62" height="8" rx="4" fill="#2563EB" opacity="0.85"/>
+    <rect x="372" y="180" width="90" height="7" rx="3.5" fill="#CBD5E1"/>
+    <rect x="372" y="194" width="76" height="7" rx="3.5" fill="#CBD5E1"/>
+    <rect x="372" y="210" width="44" height="14" rx="7" fill="url(#nxAccent)"/>
+
+    <rect x="492" y="148" width="56" height="40" rx="9" fill="#EFF6FF"/>
+    <rect x="504" y="160" width="32" height="6" rx="3" fill="#2563EB"/>
+    <rect x="504" y="172" width="22" height="5" rx="2.5" fill="#93C5FD"/>
+
+    <rect x="492" y="198" width="56" height="40" rx="9" fill="#F5F3FF"/>
+    <rect x="504" y="210" width="32" height="6" rx="3" fill="#7C3AED"/>
+    <rect x="504" y="222" width="24" height="5" rx="2.5" fill="#C4B5FD"/>
+
+    <!-- Cursor indicator controlled by phone -->
+    <path d="M438 202L438 223L444 217L449 226L453 224L448 215L456 214Z" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Laptop base -->
+    <path d="M306 268H600L586 286C583 290 578 292 572 292H334C328 292 323 290 320 286L306 268Z" fill="#E2E8F0"/>
+    <rect x="424" y="268" width="58" height="7" rx="3.5" fill="#CBD5E1"/>
+  </g>
+
+  <!-- Smartphone remote controller -->
+  <g filter="url(#nxShadow)">
+    <rect x="78" y="88" width="146" height="236" rx="26" fill="#0F172A"/>
+    <rect x="88" y="98" width="126" height="216" rx="18" fill="#FFFFFF"/>
+    <!-- Speaker notch -->
+    <rect x="132" y="106" width="38" height="5" rx="2.5" fill="#E2E8F0"/>
+
+    <!-- Status header -->
+    <rect x="104" y="124" width="56" height="8" rx="4" fill="#0F172A"/>
+    <circle cx="192" cy="128" r="5" fill="#10B981"/>
+
+    <!-- Trackpad zone -->
+    <rect x="102" y="144" width="98" height="88" rx="14" fill="url(#nxBg)" stroke="#CBD5E1" stroke-dasharray="4 4"/>
+    <circle cx="151" cy="188" r="14" fill="#2563EB" fill-opacity="0.14"/>
+    <circle cx="151" cy="188" r="5.5" fill="url(#nxAccent)"/>
+
+    <!-- Control tiles -->
+    <rect x="102" y="244" width="44" height="36" rx="10" fill="#EFF6FF"/>
+    <path d="M119 262L127 257V267L119 262Z" fill="#2563EB"/>
+    <rect x="156" y="244" width="44" height="36" rx="10" fill="#F5F3FF"/>
+    <rect x="171" y="255" width="4.5" height="14" rx="2" fill="#7C3AED"/>
+    <rect x="180" y="255" width="4.5" height="14" rx="2" fill="#7C3AED"/>
+
+    <!-- Bottom bar -->
+    <rect x="128" y="294" width="46" height="5" rx="2.5" fill="#CBD5E1"/>
+  </g>
+</svg>

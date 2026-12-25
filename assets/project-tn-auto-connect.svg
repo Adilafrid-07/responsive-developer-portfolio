@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="tnTitle tnDesc">
+  <title id="tnTitle">TN Auto Connect illustration</title>
+  <desc id="tnDesc">Minimalist map and route illustration depicting a ride-booking application with a stylized auto-rickshaw badge.</desc>
+  <defs>
+    <linearGradient id="tnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="tnRoute" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="tnAuto" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="tnShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.09"/>
+    </filter>
+    <clipPath id="mapClip">
+      <rect x="64" y="48" width="512" height="304" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#tnBg)"/>
+
+  <!-- Main map card -->
+  <g filter="url(#tnShadow)">
+    <rect x="64" y="48" width="512" height="304" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <g clip-path="url(#mapClip)">
+      <!-- Subtle map background & parks -->
+      <rect x="64" y="48" width="512" height="304" fill="#F8FAFC"/>
+      <path d="M64 110L170 92L198 168L92 198Z" fill="#EFF6FF"/>
+      <path d="M412 224L542 196L576 300L446 322Z" fill="#F5F3FF"/>
+      <path d="M242 48L360 48L340 124L228 112Z" fill="#F1F5F9"/>
+
+      <!-- Clean minimal road grid -->
+      <path d="M64 148L576 210" fill="none" stroke="#FFFFFF" stroke-width="14"/>
+      <path d="M64 148L576 210" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+      <path d="M120 352L272 48" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+      <path d="M120 352L272 48" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+
+      <path d="M388 352L484 48" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+      <path d="M388 352L484 48" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+
+      <path d="M64 268L576 292" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+      <path d="M64 268L576 292" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Highlighted route path -->
+      <path d="M158 268C178 216 214 196 276 188C336 180 390 144 468 126" fill="none" stroke="url(#tnRoute)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M158 268C178 216 214 196 276 188C336 180 390 144 468 126" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 10" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- Pickup marker -->
+      <circle cx="158" cy="268" r="18" fill="#2563EB" fill-opacity="0.16"/>
+      <circle cx="158" cy="268" r="9" fill="#2563EB" stroke="#FFFFFF" stroke-width="3"/>
+
+      <!-- Dropoff pin -->
+      <path d="M468 92C454 92 444 102 444 115C444 132 468 150 468 150C468 150 492 132 492 115C492 102 482 92 468 92Z" fill="#7C3AED"/>
+      <circle cx="468" cy="115" r="8" fill="#FFFFFF"/>
+
+      <!-- Stylized auto-rickshaw pill on route -->
+      <g filter="url(#tnShadow)">
+        <rect x="266" y="156" width="58" height="58" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+        <!-- Simple geometric auto-rickshaw icon -->
+        <path d="M279 188C279 178 286 171 296 171H306C310 171 312 174 312 178V192H279V188Z" fill="url(#tnAuto)"/>
+        <path d="M294 176H306C307.5 176 308 177 308 178.5V183H294V176Z" fill="#FFFFFF" fill-opacity="0.9"/>
+        <path d="M279 188H312V194C312 195.5 310.5 197 309 197H282C280.5 197 279 195.5 279 194V188Z" fill="#1E293B"/>
+        <circle cx="286" cy="198" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.6"/>
+        <circle cx="305" cy="198" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.6"/>
+      </g>
+
+      <!-- Bottom floating booking preview card (abstract, no fake pricing/ETA) -->
+      <g filter="url(#tnShadow)">
+        <rect x="196" y="256" width="248" height="72" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+        <circle cx="228" cy="292" r="16" fill="#EFF6FF"/>
+        <path d="M228 283V292L234 296" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="256" y="278" width="96" height="9" rx="4.5" fill="#0F172A"/>
+        <rect x="256" y="296" width="72" height="7" rx="3.5" fill="#94A3B8" opacity="0.7"/>
+        <rect x="372" y="278" width="54" height="28" rx="14" fill="url(#tnRoute)"/>
+        <path d="M394 292H404M404 292L400 288M404 292L400 296" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Top-left route chip -->
+      <g filter="url(#tnShadow)">
+        <rect x="88" y="72" width="136" height="36" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+        <circle cx="108" cy="90" r="5" fill="#2563EB"/>
+        <rect x="122" y="86" width="82" height="8" rx="4" fill="#334155"/>
+      </g>
+    </g>
+  </g>
+</svg>

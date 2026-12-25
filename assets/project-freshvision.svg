@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="fvTitle fvDesc">
+  <title id="fvTitle">FreshVision AI illustration</title>
+  <desc id="fvDesc">Minimalist interface illustration showing computer vision scanning fresh produce with subtle analysis panels.</desc>
+  <defs>
+    <linearGradient id="fvBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="fvScan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fvApple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="fvLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="fvShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#fvBg)"/>
+  <circle cx="525" cy="70" r="110" fill="#7C3AED" fill-opacity="0.06"/>
+  <circle cx="110" cy="340" r="100" fill="#2563EB" fill-opacity="0.06"/>
+
+  <!-- Main inspection frame card -->
+  <g filter="url(#fvShadow)">
+    <rect x="64" y="48" width="512" height="304" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Header bar -->
+    <rect x="64" y="48" width="512" height="44" rx="22" fill="#F8FAFC"/>
+    <rect x="64" y="72" width="512" height="20" fill="#F8FAFC"/>
+    <line x1="64" y1="92" x2="576" y2="92" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="92" cy="70" r="5" fill="#CBD5E1"/>
+    <circle cx="110" cy="70" r="5" fill="#CBD5E1"/>
+    <circle cx="128" cy="70" r="5" fill="#CBD5E1"/>
+    <rect x="242" y="63" width="156" height="14" rx="7" fill="#E2E8F0" opacity="0.8"/>
+
+    <!-- Left camera viewport -->
+    <rect x="92" y="114" width="268" height="214" rx="16" fill="#F1F5F9" stroke="#E2E8F0"/>
+
+    <!-- Subtle scan band -->
+    <rect x="112" y="168" width="228" height="72" fill="url(#fvScan)"/>
+    <line x1="112" y1="204" x2="340" y2="204" stroke="#2563EB" stroke-width="2" stroke-opacity="0.8"/>
+
+    <!-- Viewfinder corner brackets -->
+    <path d="M120 156V138C120 134 123 131 127 131H145" fill="none" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M332 156V138C332 134 329 131 325 131H307" fill="none" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M120 286V304C120 308 123 311 127 311H145" fill="none" stroke="#7C3AED" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M332 286V304C332 308 329 311 325 311H307" fill="none" stroke="#7C3AED" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Stylized geometric produce icon inside scanner -->
+    <path d="M226 178C227 166 235 156 246 155" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <path d="M232 170C244 156 263 158 265 162C256 174 242 178 232 170Z" fill="url(#fvLeaf)"/>
+    <path d="M226 184C211 174 184 182 180 212C175 247 198 282 216 282C222 282 223 279 226 279C229 279 230 282 236 282C254 282 277 247 272 212C268 182 241 174 226 184Z" fill="url(#fvApple)" opacity="0.9"/>
+    <ellipse cx="204" cy="212" rx="8" ry="18" transform="rotate(-14 204 212)" fill="#FFFFFF" fill-opacity="0.28"/>
+
+    <!-- Feature keypoint nodes -->
+    <circle cx="202" cy="202" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <circle cx="250" cy="230" r="4" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+    <circle cx="218" cy="256" r="4" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+
+    <!-- Right inspection panel -->
+    <rect x="384" y="114" width="164" height="58" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <circle cx="412" cy="143" r="14" fill="#ECFDF5"/>
+    <path d="M406 143L410.5 147.5L419 138.5" fill="none" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="436" y="133" width="84" height="8" rx="4" fill="#0F172A"/>
+    <rect x="436" y="147" width="60" height="7" rx="3.5" fill="#94A3B8" opacity="0.7"/>
+
+    <rect x="384" y="186" width="164" height="142" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="404" y="206" width="88" height="8" rx="4" fill="#334155"/>
+
+    <!-- Abstract visual bars (no invented numbers) -->
+    <rect x="404" y="230" width="124" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="404" y="230" width="96" height="8" rx="4" fill="#2563EB"/>
+
+    <rect x="404" y="256" width="124" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="404" y="256" width="82" height="8" rx="4" fill="#7C3AED"/>
+
+    <rect x="404" y="282" width="124" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="404" y="282" width="106" height="8" rx="4" fill="#10B981"/>
+
+    <rect x="404" y="302" width="64" height="10" rx="5" fill="#CBD5E1" opacity="0.6"/>
+  </g>
+</svg>
